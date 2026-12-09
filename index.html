@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>அரசு மேல்நிலைப் பள்ளி, செங்கட்டானூர் | திருவள்ளூர் மாவட்டம்</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Tamil -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Tamil"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e3a8a',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        emerald: {
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle patterns and animations */
+        .hero-pattern {
+            background-color: #0f172a;
+            background-image: radial-gradient(rgba(251, 191, 36, 0.12) 1px, transparent 1px),
+                              radial-gradient(rgba(5, 150, 105, 0.15) 1px, #0f172a 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- Top Govt Bar -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span>தமிழ்நாடு அரசு பள்ளிக்கல்வித் துறை | திருவள்ளூர் மாவட்டம்</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span><i class="fa-regular fa-clock text-gold-400 mr-1"></i> பள்ளி நேரம்: காலை 9:15 - மாலை 4:15</span>
+                <span class="hidden md:inline">|</span>
+                <a href="#admission" class="text-gold-400 hover:underline font-medium">2026-27 மாணவர் சேர்க்கை நடைபெறுகிறது</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-3 md:py-4">
+                <!-- School Crest & Name -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <!-- Custom SVG Emblem -->
+                    <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl bg-gradient-to-br from-navy-900 via-navy-800 to-emerald-800 p-1.5 flex items-center justify-center shadow-lg border-2 border-gold-500 group-hover:scale-105 transition-transform">
+                        <svg viewBox="0 0 64 64" class="w-full h-full text-gold-400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Temple Gopuram / Knowledge Arch silhouette -->
+                            <path d="M32 6L22 18H42L32 6Z" fill="currentColor"/>
+                            <rect x="24" y="19" width="16" height="5" rx="1" fill="currentColor" opacity="0.9"/>
+                            <rect x="20" y="25" width="24" height="6" rx="1" fill="currentColor" opacity="0.8"/>
+                            <!-- Open Book -->
+                            <path d="M12 36C18 34 26 35 32 39C38 35 46 34 52 36V50C46 48 38 49 32 53C26 49 18 48 12 50V36Z" stroke="#ffffff" stroke-width="2.5" fill="rgba(255,255,255,0.15)"/>
+                            <path d="M32 39V53" stroke="#ffffff" stroke-width="2"/>
+                            <!-- Torch / Lamp -->
+                            <circle cx="32" cy="31" r="2.5" fill="#fbbf24"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-base sm:text-lg md:text-xl font-extrabold text-navy-900 leading-tight">
+                            அரசு மேல்நிலைப் பள்ளி, செங்கட்டானூர்
+                        </h1>
+                        <p class="text-xs sm:text-sm font-medium text-emerald-700">
+                            ஆர்.கே. பேட்டை ஒன்றியம், திருவள்ளூர் மாவட்டம்
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+                    <a href="#home" class="px-3 py-2 rounded-lg text-sm font-semibold text-navy-900 hover:bg-slate-100 hover:text-emerald-700 transition">முகப்பு</a>
+                    <a href="#about" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-emerald-700 transition">பள்ளி பற்றி</a>
+                    <a href="#academics" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-emerald-700 transition">பாடப்பிரிவுகள்</a>
+                    <a href="#clubs" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-emerald-700 transition">சிறப்பு மன்றங்கள்</a>
+                    <a href="#notices" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:text-emerald-700 transition">அறிவிப்புகள்</a>
+                    <a href="#contact" class="ml-2 px-4 py-2 rounded-xl text-sm font-bold bg-navy-900 text-white hover:bg-emerald-700 transition shadow-sm">தொடர்புக்கு</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="பட்டியல்" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-600">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-4 space-y-1 shadow-xl">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-navy-900 hover:bg-emerald-50 hover:text-emerald-700">முகப்பு</a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">பள்ளி பற்றி</a>
+            <a href="#academics" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">பாடப்பிரிவுகள்</a>
+            <a href="#clubs" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">சிறப்பு மன்றங்கள்</a>
+            <a href="#notices" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">அறிவிப்புகள்</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-bold bg-navy-900 text-white text-center mt-2">தொடர்புக்கு</a>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero-pattern relative overflow-hidden text-white py-16 md:py-24 lg:py-28">
+        <!-- Decorative glowing orbs -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 rounded-full bg-emerald-600/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-gold-500/15 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-white/10 border border-gold-400/30 rounded-full px-4 py-1.5 backdrop-blur-sm">
+                        <i class="fa-solid fa-award text-gold-400"></i>
+                        <span class="text-xs sm:text-sm font-semibold text-gold-300 tracking-wide">அறிவார்ந்த சமுதாயத்தின் அடித்தளம்</span>
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
+                        <span class="text-gold-400 block mb-2">“கற்க கசடற”</span>
+                        தரமான கல்வியுடன் ஒளிமயமான எதிர்காலம்!
+                    </h2>
+
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        அரசு மேல்நிலைப் பள்ளி, செங்கட்டானூர் — 6-ஆம் வகுப்பு முதல் 12-ஆம் வகுப்பு வரை மாணவர்களின் அறிவுத்திறன், ஒழுக்கம் மற்றும் தனித்திறன்களை மேம்படுத்தும் சிறந்த அரசு கல்வி நிறுவனம்.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#admission" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-navy-950 font-bold text-base shadow-lg shadow-gold-500/25 flex items-center justify-center space-x-2 transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-user-graduate"></i>
+                            <span>மாணவர் சேர்க்கை விவரங்கள்</span>
+                        </a>
+                        <a href="#notices" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-base backdrop-blur-sm flex items-center justify-center space-x-2 transition">
+                            <i class="fa-solid fa-bullhorn text-gold-400"></i>
+                            <span>அறிவிப்புப் பலகை</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Feature Card / Stats -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-6">
+                            <div>
+                                <p class="text-gold-400 text-xs font-bold uppercase tracking-wider">பள்ளியின் சிறப்பம்சங்கள்</p>
+                                <h3 class="text-xl font-bold text-white mt-0.5">6 முதல் 12-ஆம் வகுப்பு வரை</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-600/30 border border-emerald-400/40 flex items-center justify-center text-emerald-300 text-xl">
+                                <i class="fa-solid fa-school"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-gold-400">100%</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">அரசு நலத்திட்ட உதவிகள்</div>
+                            </div>
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">திறன்</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">நவீன வகுப்பறைகள் (Smart Class)</div>
+                            </div>
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-sky-400">ஆய்வகம்</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">அறிவியல் & கணினி மையம்</div>
+                            </div>
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-rose-400">விளையாட்டு</div>
+                                <div class="text-xs sm:text-sm text-slate-300 mt-1">விசாலமான விளையாட்டு மைதானம்</div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-white/15 flex items-center space-x-3 text-sm text-slate-200">
+                            <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+                            <span>அனுபவம் வாய்ந்த, அர்ப்பணிப்புள்ள ஆசிரியர் குழுமம்</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Section (பள்ளி பற்றி) -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-emerald-700 font-bold text-sm tracking-wider uppercase bg-emerald-50 px-3.5 py-1 rounded-full border border-emerald-200">பள்ளி பற்றி</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy-900 mt-3">
+                    கிராமப்புற மாணவர்களின் கல்விச் சுடர்
+                </h2>
+                <p class="text-slate-600 mt-4 text-base sm:text-lg leading-relaxed">
+                    திருவள்ளூர் மாவட்டம், ஆர்.கே. பேட்டை ஒன்றியத்தில் அமைந்துள்ள செங்கட்டானூர் அரசு மேல்நிலைப் பள்ளி, சுற்றுவட்டார கிராம மாணவர்களுக்குத் தரமான கல்வியையும், நற்பண்புகளையும் வழங்கி வருகிறது.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                <!-- Left Image / Visual Banner -->
+                <div class="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-slate-100">
+                    <img 
+                        src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1000&q=80" 
+                        alt="அரசு மேல்நிலைப் பள்ளி வகுப்பறை சூழல்" 
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x520/0f172a/fbbf24?text=அரசு+மேல்நிலைப்+பள்ளி,+செங்கட்டானூர்';"
+                        class="w-full h-72 sm:h-96 object-cover"
+                    >
+                    <div class="bg-navy-900 text-white p-6">
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-quote-left text-gold-400 text-2xl mt-1"></i>
+                            <div>
+                                <p class="text-sm sm:text-base italic text-slate-200">
+                                    “ஒவ்வொரு மாணவரின் உள்ளார்ந்த திறமையையும் கண்டறிந்து, அவர்களைச் சிறந்த குடிமக்களாகவும், உயர்கல்வியில் சாதனையாளர்களாகவும் உருவாக்குவதே எமது பள்ளியின் தலையாய நோக்கமாகும்.”
+                                </p>
+                                <p class="text-xs font-bold text-gold-400 mt-2">— பள்ளி நிர்வாகம் & ஆசிரியர் குழுமம்</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Infrastructure Cards -->
+                <div class="space-y-5">
+                    <h3 class="text-xl sm:text-2xl font-bold text-navy-900 mb-2">உள்கட்டமைப்பு மற்றும் வசதிகள்</h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Facility 1 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-500 transition shadow-sm">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-tv"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-base">திறன் வகுப்பறைகள்</h4>
+                            <p class="text-sm text-slate-600 mt-1">காணொளி மற்றும் நவீன தொழில்நுட்பம் மூலமாக எளிதில் புரியும் வண்ணம் கற்பித்தல் (Smart Classrooms).</p>
+                        </div>
+
+                        <!-- Facility 2 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-500 transition shadow-sm">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-700 text-white flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-flask"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-base">அறிவியல் & கணினி ஆய்வகம்</h4>
+                            <p class="text-sm text-slate-600 mt-1">இயற்பியல், வேதியியல், உயிரியல் மற்றும் நவீன கணினி ஆய்வக வசதிகள்.</p>
+                        </div>
+
+                        <!-- Facility 3 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-500 transition shadow-sm">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-book-open-reader"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-base">பள்ளி நூலகம்</h4>
+                            <p class="text-sm text-slate-600 mt-1">பாடப்புத்தகங்கள், பொது அறிவு நூல்கள், இலக்கியங்கள் மற்றும் போட்டித் தேர்வு வழிகாட்டிகள்.</p>
+                        </div>
+
+                        <!-- Facility 4 -->
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-emerald-500 transition shadow-sm">
+                            <div class="w-11 h-11 rounded-xl bg-sky-700 text-white flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-futbol"></i>
+                            </div>
+                            <h4 class="font-bold text-navy-900 text-base">விளையாட்டு மைதானம்</h4>
+                            <p class="text-sm text-slate-600 mt-1">மாணவர்களின் உடல்நலம் மற்றும் விளையாட்டுத் திறனை ஊக்குவிக்கும் விசாலமான மைதானம்.</p>
+                        </div>
+                    </div>
+
+                    <!-- Govt Schemes Highlight -->
+                    <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center space-x-3">
+                        <i class="fa-solid fa-hand-holding-heart text-emerald-700 text-2xl"></i>
+                        <p class="text-xs sm:text-sm text-emerald-950 font-medium">
+                            தமிழ்நாடு அரசின் விலையில்லா பாடநூல்கள், சீருடைகள், மிதிவண்டி, மடிக்கணினி, காலை உணவு மற்றும் சத்தான மதிய உணவுத் திட்டங்கள் சிறப்பாகச் செயல்படுத்தப்படுகின்றன.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Academic Streams (பாடப்பிரிவுகள்) -->
+    <section id="academics" class="py-16 md:py-24 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-navy-800 font-bold text-sm tracking-wider uppercase bg-white px-3.5 py-1 rounded-full border border-slate-300 shadow-sm">கல்வித் திட்டம்</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy-900 mt-3">
+                    வகுப்புகள் மற்றும் பாடப்பிரிவுகள்
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    தமிழ் மற்றும் ஆங்கில வழிக் கல்வியில் மாணவர்களின் எதிர்கால இலக்குகளுக்கு ஏற்ற பாடப்பிரிவுகள்.
+                </p>
+            </div>
+
+            <!-- 3 Main Academic Stages -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Middle School -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-200 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-sky-100 text-sky-800 font-bold text-xs">நடுநிலை வகுப்புகள்</span>
+                            <span class="text-2xl font-extrabold text-navy-900">6 – 8</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-3">அடித்தளக் கல்வி நிலை</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            மாணவர்களின் வாசிப்புத் திறன், கணித அடிப்படை மற்றும் அறிவியல் ஆர்வத்தைத் தூண்டும் வகையில் செயல்வழிக் கற்றல் முறை.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-emerald-600"></i>
+                                <span>தமிழ், ஆங்கிலம், கணிதம்</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-emerald-600"></i>
+                                <span>அறிவியல் & சமூக அறிவியல்</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-emerald-600"></i>
+                                <span>அடிப்படை கணினி & உடற்கல்வி</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-sky-700">
+                        <i class="fa-solid fa-sparkles mr-1"></i> எண்ணும் எழுத்தும் & திறன் மேம்பாடு
+                    </div>
+                </div>
+
+                <!-- High School -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-200 card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-emerald-100 text-emerald-800 font-bold text-xs">உயர்நிலை வகுப்புகள்</span>
+                            <span class="text-2xl font-extrabold text-navy-900">9 – 10</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-3">அரசு பொதுத்தேர்வு ஆயத்தம்</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            10-ஆம் வகுப்பு அரசு பொதுத்தேர்வில் 100% தேர்ச்சி மற்றும் அதிக மதிப்பெண்கள் பெற சிறப்புப் பயிற்சிகள் மற்றும் மாதிரித் தேர்வுகள்.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-emerald-600"></i>
+                                <span>செய்முறை விளக்கங்களுடன் அறிவியல்</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-emerald-600"></i>
+                                <span>தினசரி & வாராந்திரத் தேர்வுகள்</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-check text-emerald-600"></i>
+                                <span>தனிப்பட்ட வழிகாட்டுதல் வகுப்புகள்</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-semibold text-emerald-700">
+                        <i class="fa-solid fa-trophy mr-1"></i> சிறந்த பொதுத்தேர்வு தேர்ச்சி விகிதம்
+                    </div>
+                </div>
+
+                <!-- Higher Secondary -->
+                <div class="bg-navy-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border-2 border-gold-500 card-hover flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-gold-500 text-navy-950 text-[11px] font-extrabold px-3 py-1 rounded-bl-xl">
+                        மேல்நிலை (+1 & +2)
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <span class="px-3 py-1 rounded-lg bg-white/15 text-gold-300 font-bold text-xs">மேல்நிலைப் பிரிவுகள்</span>
+                            <span class="text-2xl font-extrabold text-gold-400">11 – 12</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">உயர்கல்விக்கான நுழைவாயில்</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-5">
+                            மருத்துவம், பொறியியல், கலை, அறிவியல் மற்றும் வணிகவியல் உயர்கல்விக்கு வழிகாட்டும் முதன்மைப் பாடப்பிரிவுகள்:
+                        </p>
+                        <div class="space-y-3">
+                            <div class="p-3 rounded-xl bg-white/10 border border-white/10">
+                                <div class="font-bold text-gold-400 text-sm">1. கணிதம் - அறிவியல் பிரிவு</div>
+                                <div class="text-xs text-slate-300 mt-0.5">இயற்பியல், வேதியியல், கணிதம், உயிரியல் / கணினி அறிவியல்</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/10 border border-white/10">
+                                <div class="font-bold text-emerald-400 text-sm">2. உயிரியல் - அறிவியல் பிரிவு</div>
+                                <div class="text-xs text-slate-300 mt-0.5">இயற்பியல், வேதியியல், தாவரவியல், விலங்கியல்</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/10 border border-white/10">
+                                <div class="font-bold text-sky-300 text-sm">3. வணிகவியல் & கணினி பயன்பாடுகள்</div>
+                                <div class="text-xs text-slate-300 mt-0.5">வணிகவியல், கணக்குப்பதிவியல், பொருளியல், கணினி பயன்பாடுகள்</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/15 text-xs font-semibold text-gold-300">
+                        <i class="fa-solid fa-compass mr-1"></i> நான் முதல்வன் உயர்கல்வி வழிகாட்டுதல்
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Clubs & Co-curricular Activities (சிறப்பு மன்றங்கள் & செயல்பாடுகள்) -->
+    <section id="clubs" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-gold-600 font-bold text-sm tracking-wider uppercase bg-amber-50 px-3.5 py-1 rounded-full border border-amber-200">தனித்திறன் மேம்பாடு</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy-900 mt-3">
+                    சிறப்பு மன்றங்கள் & இணைப்பாடச் செயல்பாடுகள்
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    பாடப்புத்தகங்களைத் தாண்டி மாணவர்களின் படைப்பாற்றல், தலைமைப் பண்பு மற்றும் சமூக அக்கறையை வளர்க்கும் மன்றங்கள்.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Math Club -->
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-navy-900 to-navy-800 text-white shadow-lg card-hover border border-navy-700">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500 text-navy-950 flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-square-root-variable"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-gold-400">கணித மன்றம் (Math Club)</h3>
+                    <p class="text-sm text-slate-200 mt-2 leading-relaxed">
+                        கணிதப் புதிர்கள், விரைவுக் கணக்கீடுகள், கணித மாதிரிகள் உருவாக்கம் மற்றும் ராமானுஜன் கணித வினாடி-வினா போட்டிகள் மூலம் கணித ஆர்வத்தை வளர்த்தல்.
+                    </p>
+                </div>
+
+                <!-- Science Club -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-atom"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900">அறிவியல் மன்றம்</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        மாணவர்களின் புதிய அறிவியல் கண்டுபிடிப்புகள், அறிவியல் கண்காட்சிகள் மற்றும் சுற்றுச்சூழல் பாதுகாப்பு விழிப்புணர்வு செயல்பாடுகள்.
+                    </p>
+                </div>
+
+                <!-- Literary Club -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-feather-pointed"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900">தமிழ் இலக்கிய மன்றம்</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        பேச்சுப் போட்டி, கட்டுரை, கவிதை, திருக்குறள் ஒப்புவித்தல் மற்றும் வாசிப்பு இயக்கத்தின் மூலம் மொழித்திறனை மெருகூட்டுதல்.
+                    </p>
+                </div>
+
+                <!-- NSS -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-rose-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-hands-holding-circle"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900">நாட்டு நலப்பணித் திட்டம் (NSS)</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        மரம் நடுதல், தூய்மைப் பணி, கிராமப்புற விழிப்புணர்வு முகாம்கள் மற்றும் சமூக சேவை மூலம் மாணவர்களிடம் பொதுநல உணர்வை வளர்த்தல்.
+                    </p>
+                </div>
+
+                <!-- Scouts & Guides / JRC -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-campground"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900">சாரணர் இயக்கம் & செஞ்சிலுவைச் சங்கம்</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        ஒழுக்கம், முதலுதவிப் பயிற்சி, பேரிடர் மேலாண்மை மற்றும் தலைமைப் பண்புகளை வளர்க்கும் சாரணர் மற்றும் இளம் செஞ்சிலுவைச் சங்கம்.
+                    </p>
+                </div>
+
+                <!-- Sports -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm card-hover">
+                    <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-medal"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900">விளையாட்டு & உடற்கல்வி</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        கபடி, தடகளம், கைப்பந்து, கோ-கோ மற்றும் யோகா பயிற்சிகள் மூலம் மாவட்ட மற்றும் மாநில அளவிலான போட்டிகளில் பங்கேற்றல்.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Interactive Notice Board & Admissions Form -->
+    <section id="notices" class="py-16 md:py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                
+                <!-- Left Column: Interactive Notice Board (7 cols) -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-2xl shadow-md border border-slate-200 p-6 sm:p-8 h-full">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-5 mb-6">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center">
+                                    <i class="fa-solid fa-bullhorn"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-extrabold text-navy-900">அறிவிப்புப் பலகை</h3>
+                                    <p class="text-xs text-slate-500">பள்ளியின் முக்கிய செய்திகள் மற்றும் சுற்றறிக்கைகள்</p>
+                                </div>
+                            </div>
+
+                            <!-- Filter Buttons -->
+                            <div class="flex flex-wrap gap-1.5" id="notice-filters">
+                                <button data-filter="all" class="filter-btn active px-3 py-1.5 rounded-lg text-xs font-bold bg-navy-900 text-white transition">அனைத்தும்</button>
+                                <button data-filter="admission" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">சேர்க்கை</button>
+                                <button data-filter="exam" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">தேர்வுகள்</button>
+                                <button data-filter="event" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">நிகழ்வுகள்</button>
+                            </div>
+                        </div>
+
+                        <!-- Notices List -->
+                        <div id="notices-container" class="space-y-4">
+                            <!-- Notice Item 1 -->
+                            <div class="notice-item p-4 rounded-xl bg-amber-50/70 border border-amber-200 hover:shadow-sm transition" data-category="admission">
+                                <div class="flex items-center justify-between gap-2 mb-1.5">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-gold-500 text-navy-950 text-[11px] font-extrabold">மாணவர் சேர்க்கை</span>
+                                    <span class="text-xs text-slate-500 font-medium"><i class="fa-regular fa-calendar mr-1"></i>புதிய அறிவிப்பு</span>
+                                </div>
+                                <h4 class="font-bold text-navy-900 text-base">2026-27 கல்வியாண்டிற்கான 6 முதல் 11-ஆம் வகுப்பு சேர்க்கை</h4>
+                                <p class="text-sm text-slate-700 mt-1">
+                                    செங்கட்டானூர் மற்றும் சுற்றுவட்டாரப் பகுதி மாணவர்களுக்கான புதிய சேர்க்கை பள்ளி அலுவலகத்தில் நடைபெற்று வருகிறது. பெற்றோர்கள் உரிய சான்றிதழ்களுடன் அணுகவும்.
+                                </p>
+                            </div>
+
+                            <!-- Notice Item 2 -->
+                            <div class="notice-item p-4 rounded-xl bg-slate-50 border border-slate-200 hover:shadow-sm transition" data-category="exam">
+                                <div class="flex items-center justify-between gap-2 mb-1.5">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold">தேர்வு & வழிகாட்டுதல்</span>
+                                    <span class="text-xs text-slate-500 font-medium"><i class="fa-regular fa-calendar mr-1"></i>இந்த வாரம்</span>
+                                </div>
+                                <h4 class="font-bold text-navy-900 text-base">10 மற்றும் 12-ஆம் வகுப்பு சிறப்பு திருப்புதல் தேர்வுகள்</h4>
+                                <p class="text-sm text-slate-700 mt-1">
+                                    பொதுத்தேர்வு எழுதும் மாணவர்களுக்கான மாதிரித் தேர்வுகள் மற்றும் மாலை நேரச் சிறப்பு வகுப்புகள் திட்டமிட்டபடி நடைபெறும்.
+                                </p>
+                            </div>
+
+                            <!-- Notice Item 3 -->
+                            <div class="notice-item p-4 rounded-xl bg-slate-50 border border-slate-200 hover:shadow-sm transition" data-category="event">
+                                <div class="flex items-center justify-between gap-2 mb-1.5">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-sky-100 text-sky-800 text-[11px] font-bold">பள்ளி நிகழ்வு</span>
+                                    <span class="text-xs text-slate-500 font-medium"><i class="fa-regular fa-calendar mr-1"></i>விரைவில்</span>
+                                </div>
+                                <h4 class="font-bold text-navy-900 text-base">கணித மன்றம் & அறிவியல் கண்காட்சிப் போட்டிகள்</h4>
+                                <p class="text-sm text-slate-700 mt-1">
+                                    மாணவர்களின் அறிவியல் படைப்புகள் மற்றும் கணித மாதிரிகள் கண்காட்சியில் பங்கேற்க விரும்பும் மாணவர்கள் தங்கள் பெயர்களை வகுப்பு ஆசிரியரிடம் பதிவு செய்யவும்.
+                                </p>
+                            </div>
+
+                            <!-- Notice Item 4 -->
+                            <div class="notice-item p-4 rounded-xl bg-slate-50 border border-slate-200 hover:shadow-sm transition" data-category="event">
+                                <div class="flex items-center justify-between gap-2 mb-1.5">
+                                    <span class="px-2.5 py-0.5 rounded-md bg-purple-100 text-purple-800 text-[11px] font-bold">பெற்றோர் ஆசிரியர் கழகம்</span>
+                                    <span class="text-xs text-slate-500 font-medium"><i class="fa-regular fa-calendar mr-1"></i>மாதாந்திரக் கூட்டம்</span>
+                                </div>
+                                <h4 class="font-bold text-navy-900 text-base">பெற்றோர் - ஆசிரியர் கலந்தாய்வுக் கூட்டம்</h4>
+                                <p class="text-sm text-slate-700 mt-1">
+                                    மாணவர்களின் கற்றல் முன்னேற்றம் மற்றும் வருகைப் பதிவு குறித்து விவாதிக்க அனைத்துப் பெற்றோர்களும் தவறாமல் கலந்துகொள்ளுமாறு கேட்டுக்கொள்ளப்படுகிறார்கள்.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Student Admission Inquiry Form (5 cols) -->
+                <div id="admission" class="lg:col-span-5">
+                    <div class="bg-navy-900 text-white rounded-2xl shadow-xl p-6 sm:p-8 border border-navy-800">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center">
+                                <i class="fa-solid fa-file-signature"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-extrabold text-white">மாணவர் சேர்க்கை விசாரணை</h3>
+                                <p class="text-xs text-gold-400">2026-27 கல்வியாண்டு முன்பதிவு படிவம்</p>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-300 mb-6">
+                            உங்கள் குழந்தையின் பள்ளிச் சேர்க்கை குறித்த விவரங்களைப் பெற கீழ்க்கண்ட படிவத்தைப் பூர்த்தி செய்யவும்.
+                        </p>
+
+                        <form id="admission-form" class="space-y-4">
+                            <div>
+                                <label for="studentName" class="block text-xs font-semibold text-slate-200 mb-1.5">மாணவர் / மாணவியின் பெயர் *</label>
+                                <input type="text" id="studentName" required placeholder="எ.கா: கவின் குமார்" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="grade" class="block text-xs font-semibold text-slate-200 mb-1.5">சேர விரும்பும் வகுப்பு *</label>
+                                    <select id="grade" required class="w-full px-4 py-2.5 rounded-xl bg-navy-800 border border-white/20 text-white text-sm focus:outline-none focus:border-gold-400">
+                                        <option value="">தேர்வு செய்க</option>
+                                        <option value="6-ஆம் வகுப்பு">6-ஆம் வகுப்பு</option>
+                                        <option value="7-ஆம் வகுப்பு">7-ஆம் வகுப்பு</option>
+                                        <option value="8-ஆம் வகுப்பு">8-ஆம் வகுப்பு</option>
+                                        <option value="9-ஆம் வகுப்பு">9-ஆம் வகுப்பு</option>
+                                        <option value="11-ஆம் வகுப்பு (கணிதம்-அறிவியல்)">11-ஆம் வகுப்பு (கணிதம்-அறிவியல்)</option>
+                                        <option value="11-ஆம் வகுப்பு (உயிரியல்)">11-ஆம் வகுப்பு (உயிரியல்)</option>
+                                        <option value="11-ஆம் வகுப்பு (வணிகவியல்)">11-ஆம் வகுப்பு (வணிகவியல்)</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label for="medium" class="block text-xs font-semibold text-slate-200 mb-1.5">பயிற்று மொழி *</label>
+                                    <select id="medium" required class="w-full px-4 py-2.5 rounded-xl bg-navy-800 border border-white/20 text-white text-sm focus:outline-none focus:border-gold-400">
+                                        <option value="தமிழ் வழி">தமிழ் வழி</option>
+                                        <option value="ஆங்கில வழி">ஆங்கில வழி</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="parentName" class="block text-xs font-semibold text-slate-200 mb-1.5">பெற்றோர் / பாதுகாவலர் பெயர் *</label>
+                                <input type="text" id="parentName" required placeholder="பெற்றோர் பெயர்" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-gold-400">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-xs font-semibold text-slate-200 mb-1.5">தொலைபேசி எண் *</label>
+                                <input type="tel" id="phone" required pattern="[0-9]{10}" placeholder="10 இலக்க கைபேசி எண்" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-gold-400">
+                            </div>
+
+                            <div>
+                                <label for="village" class="block text-xs font-semibold text-slate-200 mb-1.5">ஊர் / கிராமத்தின் பெயர்</label>
+                                <input type="text" id="village" placeholder="எ.கா: செங்கட்டானூர்" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-gold-400">
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white font-bold text-sm sm:text-base shadow-lg transition flex items-center justify-center space-x-2 mt-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>விண்ணப்பத்தைச் சமர்ப்பிக்கவும்</span>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Message Box (Hidden initially) -->
+                        <div id="form-confirmation" class="hidden mt-5 p-4 rounded-xl bg-emerald-900/80 border border-emerald-400 text-emerald-100 text-sm">
+                            <div class="flex items-start space-x-3">
+                                <i class="fa-solid fa-circle-check text-emerald-400 text-xl mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-bold text-white">விண்ணப்பம் வெற்றிகரமாகப் பதிவு செய்யப்பட்டது!</h4>
+                                    <p id="confirmation-details" class="text-xs text-emerald-200 mt-1 leading-relaxed"></p>
+                                    <button type="button" id="reset-form-btn" class="mt-3 text-xs font-bold text-gold-400 hover:underline">
+                                        மற்றொரு விண்ணப்பத்தைப் பதிவு செய்ய &rarr;
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer & Contact (தொடர்புக்கு) -->
+    <footer id="contact" class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Col 1: School Info -->
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-700 text-gold-400 flex items-center justify-center text-xl border border-gold-500/50">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-white">அரசு மேல்நிலைப் பள்ளி, செங்கட்டானூர்</h3>
+                            <p class="text-xs text-emerald-400">பள்ளிக்கல்வித் துறை, தமிழ்நாடு அரசு</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+                        “கற்க கசடற” என்ற வள்ளுவரின் வாக்கிற்கிணங்க, கிராமப்புற மாணவர்களின் அறிவு வளர்ச்சிக்கும், சமூக முன்னேற்றத்திற்கும் அர்ப்பணிக்கப்பட்ட அரசு கல்வி நிறுவனம்.
+                    </p>
+                    <div class="pt-2 flex flex-wrap gap-3 text-xs">
+                        <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-300">
+                            <i class="fa-solid fa-location-dot text-gold-400 mr-1.5"></i> ஆர்.கே. பேட்டை ஒன்றியம்
+                        </span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-300">
+                            <i class="fa-solid fa-map text-emerald-400 mr-1.5"></i> திருவள்ளூர் மாவட்டம்
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4 border-l-4 border-gold-500 pl-3">விரைவு இணைப்புகள்</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-gold-400 transition flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-[10px] text-emerald-500"></i><span>முகப்பு</span></a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-[10px] text-emerald-500"></i><span>பள்ளி பற்றி & வசதிகள்</span></a></li>
+                        <li><a href="#academics" class="hover:text-gold-400 transition flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-[10px] text-emerald-500"></i><span>பாடப்பிரிவுகள் (6 - 12)</span></a></li>
+                        <li><a href="#clubs" class="hover:text-gold-400 transition flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-[10px] text-emerald-500"></i><span>கணித மன்றம் & பிற மன்றங்கள்</span></a></li>
+                        <li><a href="#admission" class="hover:text-gold-400 transition flex items-center space-x-2"><i class="fa-solid fa-chevron-right text-[10px] text-emerald-500"></i><span>மாணவர் சேர்க்கை</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact Address -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-4 border-l-4 border-emerald-500 pl-3">தொடர்பு முகவரி</h4>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-building-columns text-gold-400 mt-1"></i>
+                            <span>
+                                அரசு மேல்நிலைப் பள்ளி,<br>
+                                செங்கட்டானூர்,<br>
+                                ஆர்.கே. பேட்டை ஒன்றியம்,<br>
+                                திருவள்ளூர் மாவட்டம், தமிழ்நாடு.
+                            </span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-clock text-emerald-400"></i>
+                            <span>திங்கள் - வெள்ளி: 9:15 AM – 4:15 PM</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fa-solid fa-envelope text-sky-400"></i>
+                            <span>ghss.sengattanur@tnschools.gov.in</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright Bar -->
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-3">
+                <p>&copy; 2026 அரசு மேல்நிலைப் பள்ளி, செங்கட்டானூர். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+                <p class="text-slate-400">கல்வியே சிறந்த செல்வம் • திருவள்ளூர் மாவட்டம்</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Navigation Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when a link is clicked
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 2. Notice Board Category Filtering
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const noticeItems = document.querySelectorAll('.notice-item');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button styles
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-navy-900', 'text-white');
+                        b.classList.add('bg-slate-100', 'text-slate-700');
+                    });
+                    btn.classList.remove('bg-slate-100', 'text-slate-700');
+                    btn.classList.add('bg-navy-900', 'text-white');
+
+                    const selectedFilter = btn.getAttribute('data-filter');
+
+                    noticeItems.forEach(item => {
+                        if (selectedFilter === 'all' || item.getAttribute('data-category') === selectedFilter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // 3. Admission Inquiry Form Handling
+            const admissionForm = document.getElementById('admission-form');
+            const confirmationBox = document.getElementById('form-confirmation');
+            const confirmationDetails = document.getElementById('confirmation-details');
+            const resetFormBtn = document.getElementById('reset-form-btn');
+
+            admissionForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const studentName = document.getElementById('studentName').value.trim();
+                const grade = document.getElementById('grade').value;
+                const medium = document.getElementById('medium').value;
+                const parentName = document.getElementById('parentName').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+
+                confirmationDetails.innerHTML = `
+                    மாணவர் <strong>${studentName}</strong> (${grade} - ${medium}) சேர்க்கைக்கான விசாரணைப் பதிவு 
+                    பெற்றோர் <strong>${parentName}</strong> (${phone}) பெயரில் ஏற்றுக்கொள்ளப்பட்டது. 
+                    பள்ளி அலுவலகத்திலிருந்து விரைவில் தொடர்பு கொள்ளப்படும்.
+                `;
+
+                admissionForm.classList.add('hidden');
+                confirmationBox.classList.remove('hidden');
+            });
+
+            resetFormBtn.addEventListener('click', () => {
+                admissionForm.reset();
+                confirmationBox.classList.add('hidden');
+                admissionForm.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
